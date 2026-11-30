@@ -1,0 +1,6 @@
+{
+  "name": "NexusLive - Real-Time Social & Activity Platform",
+  "description": "High-performance real-time social platform supporting 500+ simulated users, 15+ REST APIs, live messaging, activity feeds, Redis caching telemetry, and Docker infrastructure monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
